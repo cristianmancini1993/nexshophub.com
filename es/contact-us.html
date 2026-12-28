@@ -3,6 +3,7 @@
 <html lang="es">
 <head>
 <!-- Google tag (gtag.js) -->
+<script src="/assets/js/consent.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18376654362"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -14,7 +15,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Contáctenos | nexshophub.com</title>
-<meta content="Póngase en contacto con nexshophub.com (The Lead Empire L.L.C-FZ): correo electrónico info@nexshophub.com, sede en Dubái, soporte en el idioma nativo de lunes a sábado." name="description"/>
+<meta content="Contacta con The Lead Empire L.L.C-FZ en info@nexshophub.com." name="description"/>
 <meta content="info@nexshophub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -42,13 +43,13 @@ document.addEventListener('DOMContentLoaded', function () {
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     const data = new FormData(form);
-    const subject = encodeURIComponent('[nexshophub.com] Inquiry from ' + (data.get('name') || ''));
+    const subject = encodeURIComponent('[nexshophub.com] Consulta de ' + (data.get('name') || ''));
     const body = encodeURIComponent(
-      'Name: ' + (data.get('name') || '') + '\n' +
-      'Email: ' + (data.get('email') || '') + '\n' +
-      'Phone: ' + (data.get('phone') || '') + '\n' +
-      'Order number: ' + (data.get('order') || '') + '\n\n' +
-      'Message:\n' + (data.get('message') || '')
+      'Nombre: ' + (data.get('name') || '') + '\n' +
+      'Correo: ' + (data.get('email') || '') + '\n' +
+      'Teléfono: ' + (data.get('phone') || '') + '\n' +
+      'Número de pedido: ' + (data.get('order') || '') + '\n\n' +
+      'Mensaje:\n' + (data.get('message') || '')
     );
     window.location.href = 'mailto:info@nexshophub.com?subject=' + subject + '&body=' + body;
   });
@@ -63,33 +64,19 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
 <div class="container policy-page__inner">
 <h1>Contáctenos</h1>
-<p class="policy-page__updated">¿Necesita ayuda con un pedido, envío o reembolso? Escríbanos: normalmente respondemos en 1 hora de lunes a viernes.</p>
+<p class="policy-page__updated">¿Necesitas ayuda con un pedido, un envío o una devolución? Escríbenos a info@nexshophub.com.</p>
 <div class="contact-grid">
 <div class="contact-card">
 <div class="contact-card__icon">📧</div>
 <h3>Correo electrónico</h3>
 <p>Para cualquier consulta escribir a:</p>
 <p>info@nexshophub.com</p>
-<p style="font-size:0.875rem">Respondemos en 1 hora de lunes a viernes y en 24 horas los fines de semana.</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">🕒</div>
-<h3>Horario del centro de llamadas</h3>
-<p style="margin-bottom:0.25rem">Lunes – Viernes: 09:00 – 19:00 CET</p>
-<p style="margin-bottom:0.25rem">Sábado: 09:00 – 13:00 CET</p>
-<p>Domingo: cerrado</p>
 </div>
 <div class="contact-card">
 <div class="contact-card__icon">📍</div>
 <h3>Sede</h3>
 <p>The Lead Empire L.L.C-FZ</p>
 <p>Meydan Grandstand, 6th floor,<br>Meydan Road, Dubai,<br>Emiratos Árabes Unidos</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">💬</div>
-<h3>Preguntas frecuentes</h3>
-<p>Antes de comunicarnos, eche un vistazo a las preguntas frecuentes; es posible que encuentre una respuesta inmediata:</p>
-<p>Ir a preguntas frecuentes →</p>
 </div>
 </div>
 <form class="contact-form" id="contact-form" novalidate="">
@@ -137,10 +124,11 @@ document.addEventListener('DOMContentLoaded', function () {
 <li>Meydan Grandstand, 6th floor,</li>
 <li>Meydan Road, Dubai,</li>
 <li>Emiratos Árabes Unidos</li>
+<li>Trade Licence No. 2418135</li>
 <li><a href="mailto:info@nexshophub.com">info@nexshophub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>The Lead Empire L.L.C-FZ</strong> — All rights reserved. <a href="/">nexshophub.com</a></div>
-</div><p class="ai-img-notice" lang="es" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Algunas imágenes de esta página han sido generadas o modificadas con ayuda de inteligencia artificial y se utilizan únicamente con fines ilustrativos. Es posible que no representen fielmente el aspecto real, el tamaño, los colores, las características o el rendimiento del producto.</p></footer>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>The Lead Empire L.L.C-FZ</strong> — Todos los derechos reservados. <a href="/">nexshophub.com</a></div>
+</div></footer>
 </body>
 </html>

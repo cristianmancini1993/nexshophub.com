@@ -3,6 +3,7 @@
 <html lang="lt">
 <head>
 <!-- Google tag (gtag.js) -->
+<script src="/assets/js/consent.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18376654362"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -14,7 +15,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Susisiekite su mumis | nexshophub.com</title>
-<meta content="Susisiekite su nexshophub.com (The Lead Empire L.L.C-FZ): el. paštu info@nexshophub.com, būstinė Honkongas, gimtosios kalbos palaikymas pirmadieniais–šeštadieniais." name="description"/>
+<meta content="Susisiekite su The Lead Empire L.L.C-FZ: info@nexshophub.com." name="description"/>
 <meta content="info@nexshophub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -42,13 +43,13 @@ document.addEventListener('DOMContentLoaded', function () {
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     const data = new FormData(form);
-    const subject = encodeURIComponent('[nexshophub.com] Inquiry from ' + (data.get('name') || ''));
+    const subject = encodeURIComponent('[nexshophub.com] Užklausa: ' + (data.get('name') || ''));
     const body = encodeURIComponent(
-      'Name: ' + (data.get('name') || '') + '\n' +
-      'Email: ' + (data.get('email') || '') + '\n' +
-      'Phone: ' + (data.get('phone') || '') + '\n' +
-      'Order number: ' + (data.get('order') || '') + '\n\n' +
-      'Message:\n' + (data.get('message') || '')
+      'Vardas: ' + (data.get('name') || '') + '\n' +
+      'El. paštas: ' + (data.get('email') || '') + '\n' +
+      'Telefonas: ' + (data.get('phone') || '') + '\n' +
+      'Užsakymo numeris: ' + (data.get('order') || '') + '\n\n' +
+      'Žinutė:\n' + (data.get('message') || '')
     );
     window.location.href = 'mailto:info@nexshophub.com?subject=' + subject + '&body=' + body;
   });
@@ -63,33 +64,19 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
 <div class="container policy-page__inner">
 <h1>Susisiekite su mumis</h1>
-<p class="policy-page__updated">Reikia pagalbos dėl užsakymo, pristatymo ar pinigų grąžinimo? Parašykite mums – darbo dienomis paprastai atsakome per 1 valandą.</p>
+<p class="policy-page__updated">Reikia pagalbos dėl užsakymo, pristatymo ar grąžinimo? Rašykite info@nexshophub.com.</p>
 <div class="contact-grid">
 <div class="contact-card">
 <div class="contact-card__icon">📧</div>
 <h3>El. paštas</h3>
 <p>Kilus klausimams rašykite adresu:</p>
 <p>info@nexshophub.com</p>
-<p style="font-size:0.875rem">Darbo dienomis atsakome per 1 val., savaitgaliais – per 24 val.</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">🕒</div>
-<h3>Skambučių centro darbo valandos</h3>
-<p style="margin-bottom:0.25rem">Pirmadienis–penktadienis: 09:00–19:00 CET</p>
-<p style="margin-bottom:0.25rem">Šeštadienis: 09:00 – 13:00 CET</p>
-<p>Sekmadienis: uždaryta</p>
 </div>
 <div class="contact-card">
 <div class="contact-card__icon">📍</div>
 <h3>Būstinė</h3>
 <p>The Lead Empire L.L.C-FZ</p>
 <p>Meydan Grandstand, 6th floor,<br>Meydan Road, Dubai,<br>Jungtiniai Arabų Emyratai</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">💬</div>
-<h3>Dažnai užduodami klausimai</h3>
-<p>Prieš kreipdamiesi, peržiūrėkite DUK – galite iš karto rasti atsakymą:</p>
-<p>Eikite į DUK →</p>
 </div>
 </div>
 <form class="contact-form" id="contact-form" novalidate="">
@@ -137,10 +124,11 @@ document.addEventListener('DOMContentLoaded', function () {
 <li>Meydan Grandstand, 6th floor,</li>
 <li>Meydan Road, Dubai,</li>
 <li>Jungtiniai Arabų Emyratai</li>
+<li>Trade Licence No. 2418135</li>
 <li><a href="mailto:info@nexshophub.com">info@nexshophub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>The Lead Empire L.L.C-FZ</strong> — All rights reserved. <a href="/">nexshophub.com</a></div>
-</div><p class="ai-img-notice" lang="lt" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Kai kurie šiame puslapyje esantys vaizdai buvo sukurti arba pakeisti naudojant dirbtinį intelektą ir pateikiami tik iliustraciniais tikslais. Jie gali tiksliai neatspindėti tikrosios gaminio išvaizdos, dydžio, spalvų, savybių ar veikimo.</p></footer>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>The Lead Empire L.L.C-FZ</strong> — Visos teisės saugomos. <a href="/">nexshophub.com</a></div>
+</div></footer>
 </body>
 </html>

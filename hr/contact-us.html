@@ -3,6 +3,7 @@
 <html lang="hr">
 <head>
 <!-- Google tag (gtag.js) -->
+<script src="/assets/js/consent.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18376654362"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -14,7 +15,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Kontaktirajte nas | nexshophub.com</title>
-<meta content="Stupite u kontakt s nexshophub.com (The Lead Empire L.L.C-FZ): e-pošta info@nexshophub.com, sjedište u Dubaiju, podrška na materinjem jeziku pon-sub." name="description"/>
+<meta content="Kontaktirajte The Lead Empire L.L.C-FZ na info@nexshophub.com." name="description"/>
 <meta content="info@nexshophub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -42,13 +43,13 @@ document.addEventListener('DOMContentLoaded', function () {
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     const data = new FormData(form);
-    const subject = encodeURIComponent('[nexshophub.com] Inquiry from ' + (data.get('name') || ''));
+    const subject = encodeURIComponent('[nexshophub.com] Upit od ' + (data.get('name') || ''));
     const body = encodeURIComponent(
-      'Name: ' + (data.get('name') || '') + '\n' +
-      'Email: ' + (data.get('email') || '') + '\n' +
-      'Phone: ' + (data.get('phone') || '') + '\n' +
-      'Order number: ' + (data.get('order') || '') + '\n\n' +
-      'Message:\n' + (data.get('message') || '')
+      'Ime: ' + (data.get('name') || '') + '\n' +
+      'E-mail: ' + (data.get('email') || '') + '\n' +
+      'Telefon: ' + (data.get('phone') || '') + '\n' +
+      'Broj narudžbe: ' + (data.get('order') || '') + '\n\n' +
+      'Poruka:\n' + (data.get('message') || '')
     );
     window.location.href = 'mailto:info@nexshophub.com?subject=' + subject + '&body=' + body;
   });
@@ -63,33 +64,19 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
 <div class="container policy-page__inner">
 <h1>Kontaktirajte nas</h1>
-<p class="policy-page__updated">Trebate li pomoć s narudžbom, otpremom ili povratom novca? Javite nam se — radnim danima obično odgovaramo u roku od 1 sata.</p>
+<p class="policy-page__updated">Trebate pomoć oko narudžbe, dostave ili povrata? Pišite nam na info@nexshophub.com.</p>
 <div class="contact-grid">
 <div class="contact-card">
 <div class="contact-card__icon">📧</div>
 <h3>E-mail</h3>
 <p>Za sve upite pišite na:</p>
 <p>info@nexshophub.com</p>
-<p style="font-size:0.875rem">Radnim danom odgovaramo u roku od 1 sata, vikendom u roku od 24 sata.</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">🕒</div>
-<h3>Radno vrijeme pozivnog centra</h3>
-<p style="margin-bottom:0.25rem">Ponedjeljak – petak: 09:00 – 19:00 CET</p>
-<p style="margin-bottom:0.25rem">Subota: 09:00 – 13:00 CET</p>
-<p>Nedjelja: zatvoreno</p>
 </div>
 <div class="contact-card">
 <div class="contact-card__icon">📍</div>
 <h3>Sjedište</h3>
 <p>The Lead Empire L.L.C-FZ</p>
 <p>Meydan Grandstand, 6th floor,<br>Meydan Road, Dubai,<br>Ujedinjeni Arapski Emirati</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">💬</div>
-<h3>Često postavljana pitanja</h3>
-<p>Prije nego što se obratite, pogledajte FAQ — možda ćete odmah pronaći odgovor:</p>
-<p>Idite na FAQ →</p>
 </div>
 </div>
 <form class="contact-form" id="contact-form" novalidate="">
@@ -137,10 +124,11 @@ document.addEventListener('DOMContentLoaded', function () {
 <li>Meydan Grandstand, 6th floor,</li>
 <li>Meydan Road, Dubai,</li>
 <li>Ujedinjeni Arapski Emirati</li>
+<li>Trade Licence No. 2418135</li>
 <li><a href="mailto:info@nexshophub.com">info@nexshophub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>The Lead Empire L.L.C-FZ</strong> — All rights reserved. <a href="/">nexshophub.com</a></div>
-</div><p class="ai-img-notice" lang="hr" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Neke slike na ovoj stranici izrađene su ili izmijenjene uz pomoć umjetne inteligencije i služe isključivo u ilustrativne svrhe. Možda ne prikazuju vjerno stvarni izgled, veličinu, boje, značajke ili performanse proizvoda.</p></footer>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>The Lead Empire L.L.C-FZ</strong> — Sva prava pridržana. <a href="/">nexshophub.com</a></div>
+</div></footer>
 </body>
 </html>

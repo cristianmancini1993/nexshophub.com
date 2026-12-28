@@ -3,6 +3,7 @@
 <html lang="cs">
 <head>
 <!-- Google tag (gtag.js) -->
+<script src="/assets/js/consent.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18376654362"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -14,7 +15,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Kontaktujte nás | nexshophub.com</title>
-<meta content="Kontaktujte nexshophub.com (The Lead Empire L.L.C-FZ): e-mail info@nexshophub.com, sídlo v Dubaji, podpora v rodném jazyce Po-So." name="description"/>
+<meta content="Kontaktujte The Lead Empire L.L.C-FZ na info@nexshophub.com." name="description"/>
 <meta content="info@nexshophub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -42,13 +43,13 @@ document.addEventListener('DOMContentLoaded', function () {
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     const data = new FormData(form);
-    const subject = encodeURIComponent('[nexshophub.com] Inquiry from ' + (data.get('name') || ''));
+    const subject = encodeURIComponent('[nexshophub.com] Dotaz od ' + (data.get('name') || ''));
     const body = encodeURIComponent(
-      'Name: ' + (data.get('name') || '') + '\n' +
-      'Email: ' + (data.get('email') || '') + '\n' +
-      'Phone: ' + (data.get('phone') || '') + '\n' +
-      'Order number: ' + (data.get('order') || '') + '\n\n' +
-      'Message:\n' + (data.get('message') || '')
+      'Jméno: ' + (data.get('name') || '') + '\n' +
+      'E-mail: ' + (data.get('email') || '') + '\n' +
+      'Telefon: ' + (data.get('phone') || '') + '\n' +
+      'Číslo objednávky: ' + (data.get('order') || '') + '\n\n' +
+      'Zpráva:\n' + (data.get('message') || '')
     );
     window.location.href = 'mailto:info@nexshophub.com?subject=' + subject + '&body=' + body;
   });
@@ -63,33 +64,19 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
 <div class="container policy-page__inner">
 <h1>Kontaktujte nás</h1>
-<p class="policy-page__updated">Potřebujete pomoci s objednávkou, dopravou nebo vrácením peněz? Napište nám – ve všední dny obvykle odpovídáme do 1 hodiny.</p>
+<p class="policy-page__updated">Potřebujete pomoc s objednávkou, doručením nebo vrácením? Napište na info@nexshophub.com.</p>
 <div class="contact-grid">
 <div class="contact-card">
 <div class="contact-card__icon">📧</div>
 <h3>E-mail</h3>
 <p>V případě jakýchkoli dotazů pište na:</p>
 <p>info@nexshophub.com</p>
-<p style="font-size:0.875rem">Ve všední dny odpovídáme do 1 hodiny, o víkendu do 24 hodin.</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">🕒</div>
-<h3>Otevírací doba call centra</h3>
-<p style="margin-bottom:0.25rem">Pondělí – pátek: 09:00 – 19:00 CET</p>
-<p style="margin-bottom:0.25rem">Sobota: 09:00 – 13:00 CET</p>
-<p>Neděle: zavřeno</p>
 </div>
 <div class="contact-card">
 <div class="contact-card__icon">📍</div>
 <h3>Sídlo</h3>
 <p>The Lead Empire L.L.C-FZ</p>
 <p>Meydan Grandstand, 6th floor,<br>Meydan Road, Dubai,<br>Spojené arabské emiráty</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">💬</div>
-<h3>Často kladené otázky</h3>
-<p>Než nás oslovíte, podívejte se na často kladené otázky – možná najdete okamžitou odpověď:</p>
-<p>Přejděte na FAQ →</p>
 </div>
 </div>
 <form class="contact-form" id="contact-form" novalidate="">
@@ -137,10 +124,11 @@ document.addEventListener('DOMContentLoaded', function () {
 <li>Meydan Grandstand, 6th floor,</li>
 <li>Meydan Road, Dubai,</li>
 <li>Spojené arabské emiráty</li>
+<li>Trade Licence No. 2418135</li>
 <li><a href="mailto:info@nexshophub.com">info@nexshophub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>The Lead Empire L.L.C-FZ</strong> — All rights reserved. <a href="/">nexshophub.com</a></div>
-</div><p class="ai-img-notice" lang="cs" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Některé obrázky na této stránce byly vytvořeny nebo upraveny pomocí umělé inteligence a slouží pouze k ilustračním účelům. Nemusí věrně odpovídat skutečnému vzhledu, velikosti, barvám, vlastnostem ani výkonu produktu.</p></footer>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>The Lead Empire L.L.C-FZ</strong> — Všechna práva vyhrazena. <a href="/">nexshophub.com</a></div>
+</div></footer>
 </body>
 </html>

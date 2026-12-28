@@ -2072,3 +2072,4 @@ html, body {
 section, footer, .trim-hero, .t77-order, .c4x-trust-box {
   max-width: 100%;
 }
+.t77bn-row > :only-child { grid-column: 1 / -1; }

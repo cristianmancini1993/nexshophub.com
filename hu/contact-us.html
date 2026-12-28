@@ -3,6 +3,7 @@
 <html lang="hu">
 <head>
 <!-- Google tag (gtag.js) -->
+<script src="/assets/js/consent.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18376654362"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -14,7 +15,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Vegye fel velünk a kapcsolatot | nexshophub.com</title>
-<meta content="Lépjen kapcsolatba a nexshophub.com-vel (The Lead Empire L.L.C-FZ): e-mail: info@nexshophub.com, székhely Dubaj, anyanyelvi támogatás H-Szo." name="description"/>
+<meta content="Írjon a The Lead Empire L.L.C-FZ-nek: info@nexshophub.com." name="description"/>
 <meta content="info@nexshophub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -42,13 +43,13 @@ document.addEventListener('DOMContentLoaded', function () {
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     const data = new FormData(form);
-    const subject = encodeURIComponent('[nexshophub.com] Inquiry from ' + (data.get('name') || ''));
+    const subject = encodeURIComponent('[nexshophub.com] Megkeresés: ' + (data.get('name') || ''));
     const body = encodeURIComponent(
-      'Name: ' + (data.get('name') || '') + '\n' +
-      'Email: ' + (data.get('email') || '') + '\n' +
-      'Phone: ' + (data.get('phone') || '') + '\n' +
-      'Order number: ' + (data.get('order') || '') + '\n\n' +
-      'Message:\n' + (data.get('message') || '')
+      'Név: ' + (data.get('name') || '') + '\n' +
+      'E-mail: ' + (data.get('email') || '') + '\n' +
+      'Telefon: ' + (data.get('phone') || '') + '\n' +
+      'Rendelésszám: ' + (data.get('order') || '') + '\n\n' +
+      'Üzenet:\n' + (data.get('message') || '')
     );
     window.location.href = 'mailto:info@nexshophub.com?subject=' + subject + '&body=' + body;
   });
@@ -63,33 +64,19 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
 <div class="container policy-page__inner">
 <h1>Vegye fel velünk a kapcsolatot</h1>
-<p class="policy-page__updated">Segítségre van szüksége a rendeléssel, szállítással vagy visszatérítéssel kapcsolatban? Írjon nekünk – hétköznap általában 1 órán belül válaszolunk.</p>
+<p class="policy-page__updated">Segítségre van szüksége rendeléssel, szállítással vagy visszaküldéssel kapcsolatban? Írjon az info@nexshophub.com címre.</p>
 <div class="contact-grid">
 <div class="contact-card">
 <div class="contact-card__icon">📧</div>
 <h3>Email</h3>
 <p>Bármilyen kérdés esetén írjon a következő címre:</p>
 <p>info@nexshophub.com</p>
-<p style="font-size:0.875rem">Hétköznap 1 órán belül, hétvégén 24 órán belül válaszolunk.</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">🕒</div>
-<h3>Call center nyitvatartása</h3>
-<p style="margin-bottom:0.25rem">Hétfőtől péntekig: 09:00-19:00 CET</p>
-<p style="margin-bottom:0.25rem">Szombat: 09:00-13:00 CET</p>
-<p>Vasárnap: zárva</p>
 </div>
 <div class="contact-card">
 <div class="contact-card__icon">📍</div>
 <h3>Központ</h3>
 <p>The Lead Empire L.L.C-FZ</p>
 <p>Meydan Grandstand, 6th floor,<br>Meydan Road, Dubai,<br>Egyesült Arab Emírségek</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">💬</div>
-<h3>Gyakran ismételt kérdések</h3>
-<p>Mielőtt kapcsolatba lépne, vessen egy pillantást a GYIK-re – lehet, hogy azonnal választ kap:</p>
-<p>Nyissa meg a GYIK → lehetőséget</p>
 </div>
 </div>
 <form class="contact-form" id="contact-form" novalidate="">
@@ -137,10 +124,11 @@ document.addEventListener('DOMContentLoaded', function () {
 <li>Meydan Grandstand, 6th floor,</li>
 <li>Meydan Road, Dubai,</li>
 <li>Egyesült Arab Emírségek</li>
+<li>Trade Licence No. 2418135</li>
 <li><a href="mailto:info@nexshophub.com">info@nexshophub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>The Lead Empire L.L.C-FZ</strong> — All rights reserved. <a href="/">nexshophub.com</a></div>
-</div><p class="ai-img-notice" lang="hu" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Az ezen az oldalon található egyes képek mesterséges intelligencia segítségével készültek vagy módosultak, és kizárólag szemléltető célt szolgálnak. Előfordulhat, hogy nem tükrözik hűen a termék tényleges megjelenését, méretét, színeit, tulajdonságait vagy teljesítményét.</p></footer>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>The Lead Empire L.L.C-FZ</strong> — Minden jog fenntartva. <a href="/">nexshophub.com</a></div>
+</div></footer>
 </body>
 </html>

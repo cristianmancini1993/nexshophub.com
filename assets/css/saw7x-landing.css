@@ -1935,3 +1935,4 @@ img { max-width: 100%; height: auto; }
   }
   .trim-cta { margin-left: auto; margin-right: auto; }
 }
+.t77bn-row > :only-child { grid-column: 1 / -1; }

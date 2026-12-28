@@ -26,3 +26,4 @@
 @keyframes hf-order-bump{0%,82%,100%{transform:scale(1)}88%{transform:scale(1.025)}93%{transform:scale(.995)}97%{transform:scale(1.012)}}
 @media(prefers-reduced-motion:reduce){.hf-form .hf-btn{animation:none}}
 @media(max-width:800px){.hf-hero h1{font-size:40px;line-height:1.06;letter-spacing:-.043em}.hf-hero h1:after{height:5px;margin-top:17px}.hf-form{padding-bottom:28px}}
+.hf-feature > :only-child { grid-column: 1 / -1; }

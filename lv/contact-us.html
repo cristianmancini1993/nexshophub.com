@@ -3,6 +3,7 @@
 <html lang="lv">
 <head>
 <!-- Google tag (gtag.js) -->
+<script src="/assets/js/consent.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18376654362"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -14,7 +15,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Sazinieties ar mums | nexshophub.com</title>
-<meta content="Sazinieties ar nexshophub.com (The Lead Empire L.L.C-FZ): e-pasts info@nexshophub.com, galvenā mītne Honkongā, dzimtās valodas atbalsts no pirmdienas līdz sestdienai." name="description"/>
+<meta content="Sazinieties ar The Lead Empire L.L.C-FZ: info@nexshophub.com." name="description"/>
 <meta content="info@nexshophub.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -42,13 +43,13 @@ document.addEventListener('DOMContentLoaded', function () {
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     const data = new FormData(form);
-    const subject = encodeURIComponent('[nexshophub.com] Inquiry from ' + (data.get('name') || ''));
+    const subject = encodeURIComponent('[nexshophub.com] Jautājums no ' + (data.get('name') || ''));
     const body = encodeURIComponent(
-      'Name: ' + (data.get('name') || '') + '\n' +
-      'Email: ' + (data.get('email') || '') + '\n' +
-      'Phone: ' + (data.get('phone') || '') + '\n' +
-      'Order number: ' + (data.get('order') || '') + '\n\n' +
-      'Message:\n' + (data.get('message') || '')
+      'Vārds: ' + (data.get('name') || '') + '\n' +
+      'E-pasts: ' + (data.get('email') || '') + '\n' +
+      'Tālrunis: ' + (data.get('phone') || '') + '\n' +
+      'Pasūtījuma numurs: ' + (data.get('order') || '') + '\n\n' +
+      'Ziņojums:\n' + (data.get('message') || '')
     );
     window.location.href = 'mailto:info@nexshophub.com?subject=' + subject + '&body=' + body;
   });
@@ -63,33 +64,19 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
 <div class="container policy-page__inner">
 <h1>Sazinieties ar mums</h1>
-<p class="policy-page__updated">Nepieciešama palīdzība saistībā ar pasūtījumu, piegādi vai naudas atmaksu? Rakstiet mums — mēs parasti atbildam 1 stundas laikā darba dienās.</p>
+<p class="policy-page__updated">Vajadzīga palīdzība ar pasūtījumu, piegādi vai atgriešanu? Rakstiet uz info@nexshophub.com.</p>
 <div class="contact-grid">
 <div class="contact-card">
 <div class="contact-card__icon">📧</div>
 <h3>E-pasts</h3>
 <p>Ja rodas jautājumi, rakstiet uz:</p>
 <p><a href="mailto:info@nexshophub.com" style="font-size:1.125rem;font-weight:700;color:var(--color-primary)">info@nexshophub.com</a></p>
-<p style="font-size:0.875rem">Mēs atbildam 1 stundas laikā darba dienās, 24 stundu laikā brīvdienās.</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">🕒</div>
-<h3>Zvanu centra darba laiks</h3>
-<p style="margin-bottom:0.25rem">Pirmdiena–piektdiena: 09:00–19:00 CET</p>
-<p style="margin-bottom:0.25rem">Sestdien: 09:00–13:00 CET</p>
-<p>Svētdien: slēgts</p>
 </div>
 <div class="contact-card">
 <div class="contact-card__icon">📍</div>
 <h3>Galvenā mītne</h3>
 <p>The Lead Empire L.L.C-FZ</p>
 <p>Meydan Grandstand, 6th floor,<br>Meydan Road, Dubai,<br>Apvienotie Arābu Emirāti</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">💬</div>
-<h3>Bieži uzdotie jautājumi</h3>
-<p>Pirms sazināties, apskatiet FAQ — iespējams, jūs atradīsit tūlītēju atbildi:</p>
-<p><a href="/lv/hypertrimmer/landing.html#faq" style="color:var(--color-primary);text-decoration:underline">Go to FAQ →</a></p>
 </div>
 </div>
 <form class="contact-form" id="contact-form" novalidate="">
@@ -116,7 +103,7 @@ document.addEventListener('DOMContentLoaded', function () {
 <textarea id="c-message" name="message" required=""></textarea>
 </div>
 <button class="cta-button" type="submit">Nosūtīt ziņu</button>
-<p style="text-align:center;margin-top:1rem;font-size:0.875rem;color:var(--color-text-muted)">🔒 We handle your data according to our <a href="/lv/privacy-policy.html" style="color:var(--color-primary)">Privacy Policy</a></p>
+<p style="text-align:center;margin-top:1rem;font-size:0.875rem;color:var(--color-text-muted)">🔒 Jūsu datus apstrādājam saskaņā ar dokumentu: <a href="/lv/privacy-policy.html" style="color:var(--color-primary)">Privacy Policy</a></p>
 </form>
 </div>
 </main>
@@ -137,10 +124,11 @@ document.addEventListener('DOMContentLoaded', function () {
 <li>Meydan Grandstand, 6th floor,</li>
 <li>Meydan Road, Dubai,</li>
 <li>Apvienotie Arābu Emirāti</li>
+<li>Trade Licence No. 2418135</li>
 <li><a href="mailto:info@nexshophub.com">info@nexshophub.com</a></li>
 </ul></div>
 </div>
-<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>The Lead Empire L.L.C-FZ</strong> — All rights reserved. <a href="/">nexshophub.com</a></div>
-</div><p class="ai-img-notice" lang="lv" style="margin:12px 0 0;font-size:11px;line-height:1.5;opacity:.6;text-align:center;">Daži šajā lapā redzamie attēli ir izveidoti vai pārveidoti, izmantojot mākslīgo intelektu, un tiek izmantoti tikai ilustratīviem nolūkiem. Tie var precīzi neatspoguļot izstrādājuma patieso izskatu, izmēru, krāsas, īpašības vai veiktspēju.</p></footer>
+<div class="site-footer__bottom">© <span data-year="">2026</span> <strong>The Lead Empire L.L.C-FZ</strong> — Visas tiesības aizsargātas. <a href="/">nexshophub.com</a></div>
+</div></footer>
 </body>
 </html>
